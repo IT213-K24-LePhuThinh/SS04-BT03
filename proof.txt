@@ -1,0 +1,18 @@
+=== BT03 - ETL Refactor Runtime Proof ===
+--- Case1-BinhThuong ---
+  RawMessage: Tai nan xe: xe dau keo bi lat tai km 12 quoc lo 1A. Don hang ORD-20260818-001, bien so 51A-12345, lai xe can ho tro khan cap.
+  => SUCCESS: saved id=1, order=ORD-20260818-001, plate=51A-12345, urgency=HIGH
+--------------------------------------------
+--- Case2-Markdown ---
+  RawMessage: markdown: Xe hoi giua duong. Don hang vao luc 15h, bien so 59B-12345, tai xa trung tam tai, can xe cuu ho.
+  => SUCCESS: saved id=2, order=ORD-MD-001, plate=59B-12345, urgency=MEDIUM
+--------------------------------------------
+--- Case3-ThieuDuLieu ---
+  RawMessage: thieu: Xe bi tai nan tai giao lo, tai xa bi thuong, can xu ly gap. Bien so 51A-99999.
+  => ERROR: IllegalArgumentException: orderCode khong duoc rong
+--------------------------------------------
+--- Case4-SaiBienSo ---
+  RawMessage: Tai nan: bien so xe khong hop le AAA-123, don hang ORD-INVALID, tai xa can tro giup.
+  => ERROR: IllegalArgumentException: licensePlate sai dinh dang: AAA-123
+--------------------------------------------
+=== BT03 - Done ===

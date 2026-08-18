@@ -1,0 +1,4 @@
+Call #1: [Phan tich tin nhan su co sau: Tai nan xe: xe dau keo bi lat tai km 12 quoc lo 1A]
+Call #2: [Phan tich tin nhan su co sau: markdown: Xe hoi giua duong. Don hang vao luc 15h,]
+Call #3: [Phan tich tin nhan su co sau: thieu: Xe bi tai nan tai giao lo, tai xa bi thuong]
+Call #4: [Phan tich tin nhan su co sau: Tai nan: bien so xe khong hop le AAA-123, don hang]
